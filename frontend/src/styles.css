@@ -1,0 +1,119 @@
+@import "tailwindcss";
+
+:root {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  color: #152341;
+  background: #f2f5fa;
+  scroll-padding-top: 1rem;
+}
+
+.sidebar {
+  background: #101a30;
+  color: #f3f7ff;
+}
+
+.brand {
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.brand-mark {
+  display: grid;
+  width: 2.25rem;
+  height: 2.25rem;
+  place-items: center;
+  border-radius: 0.65rem;
+  background: #99efdb;
+  color: #113433;
+  font-size: 0.8rem;
+  letter-spacing: 0.04em;
+}
+
+nav a {
+  border-radius: 0.6rem;
+  padding: 0.65rem 0.8rem;
+  color: #cfdbef;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+nav a:hover,
+nav a:focus-visible {
+  background: #253755;
+  color: white;
+}
+
+.hero {
+  background: radial-gradient(ellipse at 100% 0%, #235c68, transparent 65%), #162947;
+  color: white;
+}
+
+.hero p {
+  color: #d0e5ed;
+}
+
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  border-radius: 999px;
+  padding: 0.45rem 0.75rem;
+  background: #e5ebf5;
+  color: #314365;
+  font-size: 0.82rem;
+  font-weight: 650;
+}
+
+.status::before {
+  width: 0.45rem;
+  height: 0.45rem;
+  border-radius: 50%;
+  background: currentColor;
+  content: "";
+}
+
+.status.connected {
+  background: #ddf5eb;
+  color: #146049;
+}
+
+.status.unavailable {
+  background: #fae7e5;
+  color: #943825;
+}
+
+.panel {
+  border: 1px solid #dae2ee;
+  background: white;
+}
+
+.panel p {
+  color: #435470;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.panel .model-status {
+  background: #fdf0d8;
+  color: #744d08;
+  font-size: 0.82rem;
+}
+
+button {
+  cursor: pointer;
+  border: 1px solid #c6d5ea;
+  border-radius: 0.55rem;
+  padding: 0.55rem 0.8rem;
+  color: #194679;
+  font-size: 0.85rem;
+  font-weight: 650;
+}
+
+button:hover:enabled {
+  background: #edf4fc;
+}
+
+button:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}

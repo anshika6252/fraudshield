@@ -1,0 +1,5 @@
+-r requirements-inference.txt
+scikit-learn==1.6.1
+joblib==1.5.3
+threadpoolctl==3.6.0
+matplotlib==3.10.7
